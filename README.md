@@ -8,21 +8,6 @@
   <img src="https://streak-stats.demolab.com/?user=funari0&theme=nightowl&hide_border=true&cache_seconds=86400" alt="funari0's GitHub Streak" width="49%" />
 </p>
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=funari0&theme=github-dark&mode=dark" alt="Top Languages" />
-</p>
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=funari0&theme=github-dark&mode=dark" alt="Filip's GitHub Trophies" />
-</p>
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=funari0&theme=github-dark&mode=dark" alt="funari0's Activity Graph" />
-</p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=funari0&theme=github-dark&mode=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=funari0&theme=github-dark&mode=dark" />
-  <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=funari0&theme=github-dark&mode=dark" />
-</picture>
-
 <div align="center">
   <!---->
 </div>
